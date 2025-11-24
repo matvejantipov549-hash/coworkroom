@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | CoworkRoom</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="script.js" defer></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- Contact Hero -->
+        <section class="bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl p-8 md:p-12 text-white mb-12">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Get In Touch</h1>
+                <p class="text-xl">We'd love to hear from you! Reach out with questions, feedback, or to schedule a tour.</p>
+            </div>
+        </section>
+
+        <div class="flex flex-col lg:flex-row gap-8 mb-16">
+            <!-- Contact Form -->
+            <div class="lg:w-1/2">
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-md">
+                    <h2 class="text-2xl font-bold mb-6">Send Us a Message</h2>
+                    <form id="contactForm">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 mb-2">Name</label>
+                            <input type="text" id="name" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-4">
+                            <label for="subject" class="block text-gray-700 mb-2">Subject</label>
+                            <select id="subject" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Select a subject</option>
+                                <option value="booking">Booking Inquiry</option>
+                                <option value="tour">Schedule a Tour</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="block text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-500 text-white py-3 px-4 rounded-md hover:bg-blue-600 transition duration-300">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="lg:w-1/2">
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-md h-full">
+                    <h2 class="text-2xl font-bold mb-6">Contact Information</h2>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-lg font-semibold mb-4">Our Headquarters</h3>
+                        <div class="flex items-start mb-4">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i data-feather="map-pin" class="text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">123 Workspace Avenue</p>
+                                <p class="text-gray-600">San Francisco, CA 94107</p>
+                            </div>
+                        </div>
+                        <div class="aspect-w-16 aspect-h-9 rounded-xl overflow-hidden">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.158170833922!2d-122.3924239242666!3d37.785657971955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085807f0f6e81a3%3A0x5a2e3e5b3a8f4e1d!2s123%20Workspace%20Ave%2C%20San%20Francisco%2C%20CA%2094107!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i data-feather="mail" class="text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">Email Us</p>
+                                <a href="mailto:hello@coworkroom.com" class="text-blue-500 hover:text-blue-700">hello@coworkroom.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i data-feather="phone" class="text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">Call Us</p>
+                                <a href="tel:+14155550123" class="text-blue-500 hover:text-blue-700">(415) 555-0123</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i data-feather="clock" class="text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">Hours</p>
+                                <p class="text-gray-600">Monday - Friday: 8am - 8pm</p>
+                                <p class="text-gray-600">Saturday: 9am - 5pm</p>
+                                <p class="text-gray-600">Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Locations -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Our Locations</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <img src="http://static.photos/cityscape/640x360/11" alt="San Francisco" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">San Francisco</h3>
+                        <p class="text-gray-600 mb-4">123 Workspace Avenue, CA 94107</p>
+                        <a href="#" class="text-blue-500 hover:text-blue-700 font-medium">View Location</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <img src="http://static.photos/cityscape/640x360/12" alt="New York" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">New York</h3>
+                        <p class="text-gray-600 mb-4">456 Innovation Street, NY 10001</p>
+                        <a href="#" class="text-blue-500 hover:text-blue-700 font-medium">View Location</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <img src="http://static.photos/cityscape/640x360/13" alt="Austin" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Austin</h3>
+                        <p class="text-gray-600 mb-4">789 Creative Lane, TX 78701</p>
+                        <a href="#" class="text-blue-500 hover:text-blue-700 font-medium">View Location</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+    <script>feather.replace();</script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

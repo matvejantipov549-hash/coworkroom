@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoworkRoom - Главная страница</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="hero bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl p-8 md:p-12 text-white mb-12">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Ваше Идеальное Рабочее Пространство Ждет Вас</h1>
+                <p class="text-xl mb-8">Бронируйте современные переговорные комнаты и коворкинги всего в несколько кликов.</p>
+                <a href="Услуги.html" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 inline-block">Посмотреть Пространства</a>
+            </div>
+        </section>
+
+        <!-- Featured Spaces -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Популярные Пространства</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <img src="http://static.photos/office/640x360/1" alt="Executive Suite" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Executive Suite</h3>
+                        <p class="text-gray-600 mb-4">Идеально подходит для встреч с клиентами и мозговых штурмов.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$45/час</span>
+                            <a href="Услуги.html" class="text-blue-500 hover:text-blue-700 font-medium" data-book-room data-room-id="featured-1" data-room-name="Executive Suite">Забронировать Сейчас</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <img src="http://static.photos/workspace/640x360/2" alt="Creative Hub" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Creative Hub</h3>
+                        <p class="text-gray-600 mb-4">Вдохновите свою команду этим ярким пространством для совместной работы.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$35/час</span>
+                            <a href="Услуги.html" class="text-blue-500 hover:text-blue-700 font-medium" data-book-room data-room-id="featured-2" data-room-name="Creative Hub">Забронировать Сейчас</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <img src="http://static.photos/technology/640x360/3" alt="Tech Room" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Tech Room</h3>
+                        <p class="text-gray-600 mb-4">Оснащен новейшими технологиями для презентаций.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-lg">$50/час</span>
+                            <a href="Услуги.html" class="text-blue-500 hover:text-blue-700 font-medium" data-book-room data-room-id="featured-3" data-room-name="Tech Room">Забронировать Сейчас</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Почему выбирают CoworkRoom?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="clock" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Гибкий График</h3>
+                    <p class="text-gray-600">Бронируйте на час, день или месяц — что подходит вашему расписанию.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="wifi" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Высокоскоростной Интернет</h3>
+                    <p class="text-gray-600">Молниеносный Wi-Fi, чтобы вы оставались на связи и были продуктивны.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="coffee" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Напитки и Закуски</h3>
+                    <p class="text-gray-600">Бесплатный кофе, чай и закуски, чтобы поддерживать вашу энергию.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+    <script>feather.replace();</script>
+</body>
+</html>

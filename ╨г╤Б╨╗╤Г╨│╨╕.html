@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | CoworkRoom</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="script.js" defer></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <main class="container mx-auto px-4 py-8">
+        <h1 class="text-4xl font-bold mb-8 text-center">Our Workspaces</h1>
+        
+        <!-- Filter Section -->
+        <div class="bg-white p-6 rounded-xl shadow-md mb-8 filter-section">
+            <h2 class="text-xl font-semibold mb-4">Filter Spaces</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Capacity</label>
+                    <select class="w-full p-2 border border-gray-300 rounded-md">
+                        <option>Any</option>
+                        <option>1-4 people</option>
+                        <option>5-8 people</option>
+                        <option>9+ people</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Price Range</label>
+                    <select class="w-full p-2 border border-gray-300 rounded-md">
+                        <option>Any</option>
+                        <option>$20-$30/hr</option>
+                        <option>$31-$50/hr</option>
+                        <option>$51+ /hr</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Amenities</label>
+                    <select class="w-full p-2 border border-gray-300 rounded-md">
+                        <option>Any</option>
+                        <option>Whiteboard</option>
+                        <option>Projector</option>
+                        <option>Video Conferencing</option>
+                    </select>
+                </div>
+                <div class="flex items-end">
+                    <button class="w-full bg-blue-500 text-white py-2 px-4 rounded-md hover:bg-blue-600 transition duration-300">Apply Filters</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Spaces Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Space 1 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                <img src="http://static.photos/office/640x360/4" alt="Executive Suite" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold">Executive Suite</h3>
+                        <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Popular</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Professional space for important meetings and presentations.</p>
+                    <div class="flex items-center text-gray-500 mb-4">
+                        <i data-feather="users" class="mr-1"></i>
+                        <span class="ml-1">Max 6 people</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-lg">$45/hr</span>
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300" data-book-room data-room-id="space-1" data-room-name="Executive Suite">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Space 2 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                <img src="http://static.photos/workspace/640x360/5" alt="Creative Hub" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2">Creative Hub</h3>
+                    <p class="text-gray-600 mb-4">Bright and inspiring space for brainstorming sessions.</p>
+                    <div class="flex items-center text-gray-500 mb-4">
+                        <i data-feather="users" class="mr-1"></i>
+                        <span class="ml-1">Max 8 people</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-lg">$35/hr</span>
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300" data-book-room data-room-id="space-2" data-room-name="Creative Hub">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Space 3 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                <img src="http://static.photos/technology/640x360/6" alt="Tech Room" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2">Tech Room</h3>
+                    <p class="text-gray-600 mb-4">Equipped with all the latest technology for your needs.</p>
+                    <div class="flex items-center text-gray-500 mb-4">
+                        <i data-feather="users" class="mr-1"></i>
+                        <span class="ml-1">Max 10 people</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-lg">$50/hr</span>
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300" data-book-room data-room-id="space-3" data-room-name="Tech Room">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Space 4 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                <img src="http://static.photos/minimal/640x360/7" alt="Minimal Office" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2">Minimal Office</h3>
+                    <p class="text-gray-600 mb-4">Clean and distraction-free environment for focused work.</p>
+                    <div class="flex items-center text-gray-500 mb-4">
+                        <i data-feather="users" class="mr-1"></i>
+                        <span class="ml-1">Max 4 people</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-lg">$30/hr</span>
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300" data-book-room data-room-id="space-4" data-room-name="Minimal Office">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Space 5 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                <img src="http://static.photos/workspace/640x360/8" alt="Conference Room" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2">Conference Room</h3>
+                    <p class="text-gray-600 mb-4">Large space perfect for company meetings and events.</p>
+                    <div class="flex items-center text-gray-500 mb-4">
+                        <i data-feather="users" class="mr-1"></i>
+                        <span class="ml-1">Max 15 people</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-lg">$60/hr</span>
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300" data-book-room data-room-id="space-5" data-room-name="Conference Room">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Space 6 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                <img src="http://static.photos/office/640x360/9" alt="Private Office" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2">Private Office</h3>
+                    <p class="text-gray-600 mb-4">Quiet space for individuals or small teams.</p>
+                    <div class="flex items-center text-gray-500 mb-4">
+                        <i data-feather="users" class="mr-1"></i>
+                        <span class="ml-1">Max 2 people</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-lg">$25/hr</span>
+                        <button class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300" data-book-room data-room-id="space-6" data-room-name="Private Office">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <custom-footer></custom-footer>
+    <script>feather.replace();</script>
+</body>
+</html>

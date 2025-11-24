@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | CoworkRoom</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="script.js" defer></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- About Hero -->
+        <section class="bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl p-8 md:p-12 text-white mb-12">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Story</h1>
+                <p class="text-xl">Creating spaces that inspire productivity and collaboration.</p>
+            </div>
+        </section>
+
+        <!-- Our Mission -->
+        <section class="mb-16">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/office/640x360/10" alt="Our Team" class="rounded-xl shadow-md w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-4">Our Mission</h2>
+                    <p class="text-gray-600 mb-4">At CoworkRoom, we believe that the right workspace can transform the way people work. Our mission is to provide flexible, inspiring environments that foster creativity, collaboration, and productivity.</p>
+                    <p class="text-gray-600">Founded in 2018, we've grown from a single location to a network of premium workspaces across the country, serving thousands of professionals, startups, and established businesses.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Values -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Our Values</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="bg-blue-100 p-3 rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                        <i data-feather="users" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Community</h3>
+                    <p class="text-gray-600">We build spaces that connect people and foster meaningful relationships.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="bg-blue-100 p-3 rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                        <i data-feather="zap" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Innovation</h3>
+                    <p class="text-gray-600">We constantly evolve our spaces to meet the changing needs of modern work.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="bg-blue-100 p-3 rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                        <i data-feather="heart" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Sustainability</h3>
+                    <p class="text-gray-600">We're committed to eco-friendly practices in all our locations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Meet The Team</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                    <img src="http://static.photos/people/200x200/1" alt="Alex Johnson" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">Alex Johnson</h3>
+                    <p class="text-blue-600 mb-2">Founder & CEO</p>
+                    <p class="text-gray-600">Visionary leader with 15+ years in real estate and workspace design.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                    <img src="http://static.photos/people/200x200/2" alt="Sarah Chen" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">Sarah Chen</h3>
+                    <p class="text-blue-600 mb-2">Operations Director</p>
+                    <p class="text-gray-600">Ensures all our locations run smoothly and exceed expectations.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                    <img src="http://static.photos/people/200x200/3" alt="Michael Rodriguez" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">Michael Rodriguez</h3>
+                    <p class="text-blue-600 mb-2">Head of Design</p>
+                    <p class="text-gray-600">Creates inspiring spaces that balance form and function.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                    <img src="http://static.photos/people/200x200/4" alt="Priya Patel" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">Priya Patel</h3>
+                    <p class="text-blue-600 mb-2">Community Manager</p>
+                    <p class="text-gray-600">Builds relationships and creates memorable experiences for our members.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+    <script>feather.replace();</script>
+</body>
+</html>
